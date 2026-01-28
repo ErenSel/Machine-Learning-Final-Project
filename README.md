@@ -93,3 +93,10 @@ pip install -r requirements.txt
 ```bash
 jupyter notebook
 ```
+Notes
+
+The virtual environment itself is intentionally not included in the repository.
+
+All experiments, evaluations, and results are contained in the notebook file.
+
+The project strictly follows the course rules: no deep learning, no AutoML, and only allowed libraries are used.
