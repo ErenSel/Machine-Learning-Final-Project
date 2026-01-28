@@ -72,18 +72,24 @@ Main libraries used:
 ```bash
 git clone https://github.com/ErenSel/Machine-Learning-Final-Project.git
 cd Machine-Learning-Final-Project
-
-2. (Optional) Create and activate a virtual environment
+```
+### 2. (Optional) Create and activate a virtual environment
+```bash
 python -m venv venv
-
+```
 Windows
+```bash
 venv\Scripts\activate
-
+```
 macOS / Linux
+```bash
 source venv/bin/activate
-
-3. Install dependencies
+```
+### 3. Install dependencies
+```bash
 pip install -r requirements.txt
-
-4. Run the notebook
+```
+### 4. Run the notebook
+```bash
 jupyter notebook
+```
